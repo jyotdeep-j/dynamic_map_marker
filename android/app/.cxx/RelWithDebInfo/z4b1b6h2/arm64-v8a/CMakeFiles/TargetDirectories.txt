@@ -1,0 +1,2 @@
+/Users/iapp/Desktop/projects/trans_alliance_flutter/android/app/.cxx/RelWithDebInfo/z4b1b6h2/arm64-v8a/CMakeFiles/edit_cache.dir
+/Users/iapp/Desktop/projects/trans_alliance_flutter/android/app/.cxx/RelWithDebInfo/z4b1b6h2/arm64-v8a/CMakeFiles/rebuild_cache.dir

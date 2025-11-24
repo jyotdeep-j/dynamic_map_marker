@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "933722575525",
+    "project_id": "trans-alliance-bfeed",
+    "storage_bucket": "trans-alliance-bfeed.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:933722575525:android:7c24074f802843f2d0334c",
+        "android_client_info": {
+          "package_name": "com.app.trans.alliance"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBkrAn7BycVzXNCLiwb8BS4NemgO4Rfo-o"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
